@@ -17,6 +17,7 @@ import { SITE, FAQS } from "@/lib/site";
 export const metadata: Metadata = {
   title: `${SITE.name} | Modified Car, Drift & Show Car Coverage | ${SITE.phone}`,
   description: SITE.description,
+  alternates: { canonical: "/" },
   openGraph: {
     title: `${SITE.name} | Modified Car, Drift & Show Car Coverage | ${SITE.phone}`,
     description: SITE.description,
